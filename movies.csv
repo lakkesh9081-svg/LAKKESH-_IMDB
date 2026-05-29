@@ -1,0 +1,251 @@
+Rank,Title,Year,Rating
+1,The Shawshank Redemption,1994,9.2
+2,The Godfather,1972,9.2
+3,The Dark Knight,2008,9.0
+4,The Godfather Part II,1974,9.0
+5,12 Angry Men,1957,9.0
+6,The Lord of the Rings: The Return of the King,2003,9.0
+7,Schindler's List,1993,9.0
+8,Pulp Fiction,1994,8.9
+9,The Lord of the Rings: The Fellowship of the Ring,2001,8.9
+10,The Good the Bad and the Ugly,1966,8.8
+11,Forrest Gump,1994,8.8
+12,Fight Club,1999,8.8
+13,The Lord of the Rings: The Two Towers,2002,8.8
+14,Inception,2010,8.8
+15,Star Wars: Episode V - The Empire Strikes Back,1980,8.7
+16,The Matrix,1999,8.7
+17,Goodfellas,1990,8.7
+18,One Flew Over the Cuckoo's Nest,1975,8.7
+19,Se7en,1995,8.6
+20,Seven Samurai,1954,8.6
+21,It's a Wonderful Life,1946,8.6
+22,The Silence of the Lambs,1991,8.6
+23,Saving Private Ryan,1998,8.6
+24,City of God,2002,8.6
+25,Interstellar,2014,8.6
+26,Life Is Beautiful,1997,8.6
+27,The Green Mile,1999,8.6
+28,Terminator 2: Judgment Day,1991,8.6
+29,Star Wars,1977,8.6
+30,Back to the Future,1985,8.5
+31,Spirited Away,2001,8.5
+32,The Pianist,2002,8.5
+33,Parasite,2019,8.5
+34,Psycho,1960,8.5
+35,Gladiator,2000,8.5
+36,The Lion King,1994,8.5
+37,Leon: The Professional,1994,8.5
+38,The Departed,2006,8.5
+39,Whiplash,2014,8.5
+40,The Prestige,2006,8.5
+41,The Usual Suspects,1995,8.5
+42,Harakiri,1962,8.5
+43,Casablanca,1942,8.5
+44,Grave of the Fireflies,1988,8.5
+45,Modern Times,1936,8.5
+46,Rear Window,1954,8.5
+47,Cinema Paradiso,1988,8.5
+48,Alien,1979,8.5
+49,Apocalypse Now,1979,8.4
+50,Memento,2000,8.4
+51,Raiders of the Lost Ark,1981,8.4
+52,Django Unchained,2012,8.4
+53,The Shining,1980,8.4
+54,WALL·E,2008,8.4
+55,American Beauty,1999,8.3
+56,Avengers: Infinity War,2018,8.4
+57,The Dark Knight Rises,2012,8.4
+58,Princess Mononoke,1997,8.4
+59,Oldboy,2003,8.4
+60,Aliens,1986,8.4
+61,Once Upon a Time in America,1984,8.3
+62,Coco,2017,8.4
+63,Witness for the Prosecution,1957,8.4
+64,Das Boot,1981,8.4
+65,Citizen Kane,1941,8.3
+66,Braveheart,1995,8.3
+67,Amadeus,1984,8.3
+68,Toy Story,1995,8.3
+69,Inglourious Basterds,2009,8.3
+70,Requiem for a Dream,2000,8.3
+71,Good Will Hunting,1997,8.3
+72,2001: A Space Odyssey,1968,8.3
+73,Vertigo,1958,8.3
+74,Reservoir Dogs,1992,8.3
+75,M,1931,8.3
+76,Eternal Sunshine of the Spotless Mind,2004,8.3
+77,The Hunt,2012,8.3
+78,Full Metal Jacket,1987,8.3
+79,Bicycle Thieves,1948,8.3
+80,Singin' in the Rain,1952,8.3
+81,Toy Story 3,2010,8.3
+82,Snatch,2000,8.2
+83,3 Idiots,2009,8.4
+84,Monty Python and the Holy Grail,1975,8.2
+85,Scarface,1983,8.3
+86,Taxi Driver,1976,8.2
+87,Lawrence of Arabia,1962,8.3
+88,The Sting,1973,8.3
+89,A Clockwork Orange,1971,8.3
+90,Double Indemnity,1944,8.3
+91,Amélie,2001,8.3
+92,To Kill a Mockingbird,1962,8.3
+93,The Apartment,1960,8.3
+94,Up,2009,8.3
+95,Indiana Jones and the Last Crusade,1989,8.2
+96,Heat,1995,8.3
+97,L.A. Confidential,1997,8.2
+98,Die Hard,1988,8.2
+99,Batman Begins,2005,8.2
+100,Yojimbo,1961,8.2
+101,For a Few Dollars More,1965,8.2
+102,Green Book,2018,8.2
+103,Ikiru,1952,8.3
+104,The Wolf of Wall Street,2013,8.2
+105,Some Like It Hot,1959,8.2
+106,The Kid,1921,8.2
+107,Ran,1985,8.2
+108,Unforgiven,1992,8.2
+109,Pan's Labyrinth,2006,8.2
+110,There Will Be Blood,2007,8.2
+111,The Sixth Sense,1999,8.2
+112,A Beautiful Mind,2001,8.2
+113,The Great Dictator,1940,8.2
+114,Casino,1995,8.2
+115,Shutter Island,2010,8.2
+116,Judgment at Nuremberg,1961,8.3
+117,The Treasure of the Sierra Madre,1948,8.2
+118,Spider-Man: Into the Spider-Verse,2018,8.4
+119,Jurassic Park,1993,8.2
+120,1917,2019,8.2
+121,The Truman Show,1998,8.2
+122,Inside Out,2015,8.1
+123,The Elephant Man,1980,8.2
+124,No Country for Old Men,2007,8.2
+125,The Thing,1982,8.2
+126,The Father,2020,8.2
+127,V for Vendetta,2005,8.1
+128,Blade Runner 2049,2017,8.0
+129,Trainspotting,1996,8.1
+130,Fargo,1996,8.1
+131,Finding Nemo,2003,8.2
+132,Kill Bill: Vol. 1,2003,8.2
+133,Warrior,2011,8.1
+134,The Big Lebowski,1998,8.1
+135,The Grand Budapest Hotel,2014,8.1
+136,Gone Girl,2014,8.1
+137,Prisoners,2013,8.1
+138,Howl's Moving Castle,2004,8.2
+139,The Gold Rush,1925,8.1
+140,Catch Me If You Can,2002,8.1
+141,The Deer Hunter,1978,8.1
+142,Children of Heaven,1997,8.2
+143,The Third Man,1949,8.1
+144,Gran Torino,2008,8.1
+145,Klaus,2019,8.2
+146,On the Waterfront,1954,8.1
+147,Wild Strawberries,1957,8.1
+148,In the Name of the Father,1993,8.1
+149,The Wages of Fear,1953,8.2
+150,Mary and Max,2009,8.1
+151,Before Sunrise,1995,8.1
+152,Mr. Smith Goes to Washington,1939,8.1
+153,Persona,1966,8.1
+154,Memories of Murder,2003,8.1
+155,Hotel Rwanda,2004,8.1
+156,Ben-Hur,1959,8.1
+157,Dead Poets Society,1989,8.1
+158,Hacksaw Ridge,2016,8.1
+159,Stand by Me,1986,8.1
+160,Network,1976,8.1
+161,Platoon,1986,8.1
+162,The Seventh Seal,1957,8.1
+163,Into the Wild,2007,8.1
+164,The Passion of Joan of Arc,1928,8.1
+165,Life of Brian,1979,8.0
+166,12 Years a Slave,2013,8.1
+167,Rush,2013,8.1
+168,Spotlight,2015,8.1
+169,Logan,2017,8.1
+170,The Terminator,1984,8.1
+171,Groundhog Day,1993,8.0
+172,Ratatouille,2007,8.1
+173,Hotel Mumbai,2018,8.0
+174,The Help,2011,8.1
+175,La Haine,1995,8.1
+176,Blade Runner,1982,8.1
+177,Lock Stock and Two Smoking Barrels,1998,8.1
+178,Monsters Inc.,2001,8.1
+179,The Exorcist,1973,8.1
+180,The Best Years of Our Lives,1946,8.1
+181,Dune: Part Two,2024,8.5
+182,The Incredibles,2004,8.0
+183,To Be or Not to Be,1942,8.1
+184,Pirates of the Caribbean: The Curse of the Black Pearl,2003,8.1
+185,Hachi: A Dog's Tale,2009,8.1
+186,Gandhi,1982,8.0
+187,Rebecca,1940,8.1
+188,Cool Hand Luke,1967,8.1
+189,The Grapes of Wrath,1940,8.1
+190,Amores Perros,2000,8.1
+191,My Neighbor Totoro,1988,8.1
+192,The Sound of Music,1965,8.1
+193,It Happened One Night,1934,8.1
+194,The 400 Blows,1959,8.1
+195,Persona,1966,8.1
+196,The Handmaiden,2016,8.1
+197,Aladdin,1992,8.0
+198,Jai Bhim,2021,8.7
+199,Dances with Wolves,1990,8.0
+200,The Battle of Algiers,1966,8.1
+201,Dr. Strangelove,1964,8.3
+202,Andhadhun,2018,8.2
+203,Fanny and Alexander,1982,8.1
+204,The Princess Bride,1987,8.0
+205,PK,2014,8.1
+206,Paris Texas,1984,8.1
+207,The Iron Giant,1999,8.1
+208,Neon Genesis Evangelion: The End of Evangelion,1997,8.1
+209,Infernal Affairs,2002,8.0
+210,Before Sunset,2004,8.1
+211,The Wizard of Oz,1939,8.1
+212,The Hidden Fortress,1958,8.0
+213,Three Billboards Outside Ebbing Missouri,2017,8.1
+214,Akira,1988,8.0
+215,The Night of the Hunter,1955,8.0
+216,The Battle of Algiers,1966,8.1
+217,Wild Tales,2014,8.1
+218,Paths of Glory,1957,8.1
+219,The General,1926,8.1
+220,The Deer Hunter,1978,8.1
+221,The Big Sleep,1946,8.0
+222,Barry Lyndon,1975,8.1
+223,Chinatown,1974,8.1
+224,The Secret in Their Eyes,2009,8.2
+225,Mad Max: Fury Road,2015,8.1
+226,Rocky,1976,8.1
+227,Shutter Island,2010,8.2
+228,The Father,2020,8.2
+229,Harry Potter and the Deathly Hallows Part 2,2011,8.1
+230,Monsters University,2013,7.9
+231,Everything Everywhere All at Once,2022,7.9
+232,Spotlight,2015,8.1
+233,Ford v Ferrari,2019,8.1
+234,The Revenant,2015,8.0
+235,1917,2019,8.2
+236,The Social Network,2010,7.8
+237,The King's Speech,2010,8.0
+238,Slumdog Millionaire,2008,8.0
+239,Room,2015,8.1
+240,Arrival,2016,7.9
+241,Her,2013,8.0
+242,A Separation,2011,8.3
+243,The Grand Budapest Hotel,2014,8.1
+244,Prisoners,2013,8.1
+245,Gone Girl,2014,8.1
+246,The Martian,2015,8.0
+247,Soul,2020,8.0
+248,Capernaum,2018,8.4
+249,The Boy in the Striped Pajamas,2008,7.7
+250,Your Name,2016,8.4

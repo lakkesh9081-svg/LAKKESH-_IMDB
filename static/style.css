@@ -1,0 +1,164 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:linear-gradient(to right,#141e30,#243b55);
+
+    min-height:100vh;
+
+    padding:40px;
+
+    color:white;
+}
+
+.container{
+
+    width:95%;
+
+    margin:auto;
+}
+
+.title-section{
+
+    text-align:center;
+
+    margin-bottom:40px;
+}
+
+.title-section h1{
+
+    font-size:60px;
+
+    color:#00e5ff;
+
+    margin-bottom:10px;
+
+    text-shadow:0 0 20px rgba(0,229,255,0.8);
+}
+
+.title-section p{
+
+    font-size:20px;
+
+    opacity:0.8;
+}
+
+.table-container{
+
+    background:rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:25px;
+
+    padding:25px;
+
+    box-shadow:0 8px 32px rgba(0,0,0,0.4);
+
+    overflow-x:auto;
+}
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+}
+
+thead{
+
+    background:rgba(0,229,255,0.15);
+}
+
+th{
+
+    padding:20px;
+
+    color:#00e5ff;
+
+    font-size:18px;
+
+    letter-spacing:1px;
+
+    text-transform:uppercase;
+}
+
+td{
+
+    padding:18px;
+
+    text-align:center;
+
+    border-bottom:1px solid rgba(255,255,255,0.08);
+
+    transition:0.3s;
+}
+
+tbody tr{
+
+    transition:0.3s;
+}
+
+tbody tr:hover{
+
+    background:rgba(255,255,255,0.06);
+
+    transform:scale(1.01);
+}
+
+.rank{
+
+    font-weight:bold;
+
+    color:#00e5ff;
+}
+
+.title{
+
+    font-weight:500;
+
+    text-align:left;
+}
+
+.rating{
+
+    color:#ffd700;
+
+    font-weight:bold;
+}
+
+tbody tr:nth-child(even){
+
+    background:rgba(255,255,255,0.03);
+}
+
+@media(max-width:768px){
+
+    .title-section h1{
+
+        font-size:38px;
+    }
+
+    th{
+
+        font-size:14px;
+
+        padding:15px;
+    }
+
+    td{
+
+        font-size:13px;
+
+        padding:14px;
+    }
+
+}
