@@ -1,35 +1,65 @@
-import requests
+from selenium import webdriver
+from selenium.webdriver.chrome.service import Service
+from selenium.webdriver.common.by import By
+from webdriver_manager.chrome import ChromeDriverManager
 import pandas as pd
+import time
 
-url = "https://imdb236.p.rapidapi.com/imdb/top250-movies"
+# Chrome Options
+options = webdriver.ChromeOptions()
+options.add_argument("--headless")  # Browser open ஆகாமல் run ஆகும்
 
-headers = {
-    "x-rapidapi-key": "YOUR_API_KEY",
-    "x-rapidapi-host": "imdb236.p.rapidapi.com"
-}
+# Launch Chrome
+driver = webdriver.Chrome(
+    service=Service(ChromeDriverManager().install()),
+    options=options
+)
 
-response = requests.get(url, headers=headers)
+# IMDb Top 250 URL
+url = "https://www.imdb.com/chart/top/"
+driver.get(url)
 
-data = response.json()
+# Wait for page to load
+time.sleep(5)
 
-movies = []
+# Get movie rows
+movies = driver.find_elements(By.CSS_SELECTOR, "li.ipc-metadata-list-summary-item")
 
-rank = 1
+ranks = []
+movie_names = []
+years = []
+ratings = []
 
-for movie in data:
+for index, movie in enumerate(movies, start=1):
+    try:
+        title = movie.find_element(By.TAG_NAME, "h3").text
 
-    title = movie["primaryTitle"]
+        metadata = movie.find_elements(By.CLASS_NAME, "cli-title-metadata-item")
+        year = metadata[0].text if len(metadata) > 0 else "N/A"
 
-    year = movie["startYear"]
+        rating = movie.find_element(By.CSS_SELECTOR, "span.ipc-rating-star--rating").text
 
-    rating = movie["averageRating"]
+        ranks.append(index)
+        movie_names.append(title)
+        years.append(year)
+        ratings.append(rating)
 
-    movies.append([rank, title, year, rating])
+    except Exception as e:
+        print("Error:", e)
 
-    rank += 1
+# Create DataFrame
+df = pd.DataFrame({
+    "Rank": ranks,
+    "Movie Title": movie_names,
+    "Year": years,
+    "IMDb Rating": ratings
+})
 
-df = pd.DataFrame(movies, columns=["Rank", "Title", "Year", "Rating"])
+# Save to Excel
+excel_file = "IMDb_Top250_Movies.xlsx"
+df.to_excel(excel_file, index=False)
 
-df.to_csv("movies.csv", index=False)
+print(f"Excel file saved successfully: {excel_file}")
 
-print("IMDb Top 250 Movies Scraped Successfully")
+# Close browser
+driver.quit()
